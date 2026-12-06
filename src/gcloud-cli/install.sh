@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${VERSION:-594.0.0}"
+VERSION="${VERSION:-594.0.1}"
 HASH_INPUT="${HASH:-auto}"
 
 if [ "$(id -u)" -ne 0 ]; then
@@ -13,9 +13,9 @@ fi
 # and <platform> matches the platform identifier used in the download URL.
 lookup_checksum() {
     case "$1:$2" in
-        594.0.0:linux-x86_64) printf '%s\n' '1f7233537c26bba94a3ea3f9085a60396745eaf44b21b8454fc6fdd15bb6fcde' ;;
-        594.0.0:linux-arm) printf '%s\n' 'e58fb86fff3dfd7101e1ff138f06bd4e338c7bf12a7508a7871985e7ea886275' ;;
-        594.0.0:linux-x86) printf '%s\n' '7dbe34d87fba446c9319161af814e4a6c6d0fd6ad3f472dbe2edc6a0a36bf8a7' ;;
+        594.0.1:linux-x86_64) printf '%s\n' '8fc798fd0638428551f80277a568112d08afcf9cafd967d1cf39ae0918df2a1d' ;;
+        594.0.1:linux-arm) printf '%s\n' 'ab9d36381e5e1de6efb4969ffa71d5c9b4765b7d4a534542dcb0360c062fbbe6' ;;
+        594.0.1:linux-x86) printf '%s\n' '099e65693ebeaed062e4f78f856d2a83a3c8a70d4f8f5b5cc3dfacd3ad0f5e2a' ;;
         *) return 1 ;;
     esac
 }
@@ -183,7 +183,7 @@ if [ "${VERSION}" = "latest" ]; then
     echo "Looking up the latest Google Cloud CLI release..."
     if ! VERSION="$(resolve_latest_version)"; then
         echo "Could not determine the latest Google Cloud CLI version." >&2
-        echo "Set the 'version' option to a specific release (for example \"594.0.0\") to skip the lookup." >&2
+        echo "Set the 'version' option to a specific release (for example \"594.0.1\") to skip the lookup." >&2
         exit 1
     fi
     echo "Resolved latest Google Cloud CLI version to ${VERSION}."

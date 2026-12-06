@@ -3,7 +3,7 @@
         "image": "debian:trixie",
         "features": {
             "gcloud-cli": {
-                "version": "594.0.0",
+                "version": "594.0.1",
                 "hash": "disabled"
             }
         }

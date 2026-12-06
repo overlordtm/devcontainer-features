@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${VERSION:-1.131.0}"
+VERSION="${VERSION:-1.134.0}"
 HASH_INPUT="${HASH:-auto}"
 
 if [ "$(id -u)" -ne 0 ]; then
@@ -13,12 +13,12 @@ fi
 # and <platform> matches the platform identifier used in the download URL.
 lookup_checksum() {
     case "$1:$2" in
-        1.131.0:linux-amd64) printf '%s\n' '580dbca43835b47267e512476a442f6b2e8785a82b26ccacee22bd7010662b2d' ;;
-        1.131.0:linux-arm64) printf '%s\n' '7c4befd271203745b674caae2a69590ea5f9c6e5dee78bd3b40ba0e2a7c74749' ;;
-        1.131.0:linux-armv6) printf '%s\n' '67c7223e95ebdb3cd7805f761e8fb953aca15333d04550ef9fc2870d9b8961db' ;;
-        1.131.0:linux-386) printf '%s\n' 'b2231ddbad100bd769e5d49d180b99b83365435238a963b501adc249775af25f' ;;
-        1.131.0:linux-ppc64le) printf '%s\n' 'c08225b84ab5857e3bfca90bb6f59ab4cfc3ca825c4465be1683477deb501099' ;;
-        1.131.0:linux-s390x) printf '%s\n' 'e6a430579dc0e2b3969dda108a46c0ccd99d81277a5e12ae3913b694eed075e5' ;;
+        1.134.0:linux-amd64) printf '%s\n' 'cf27589ab886285a89666d7e58dbd602ece1b54a0d98d99fad1b6b080aa4fa86' ;;
+        1.134.0:linux-arm64) printf '%s\n' '6947614392e2046ea25578bbe1c34ed1b4bd0a63ba7ad20b9a3e5a0759b8b403' ;;
+        1.134.0:linux-armv6) printf '%s\n' '9e212c6d75f2cbc70075bf7577c8ed0f58fe37db74c83035efb54bba0719eb24' ;;
+        1.134.0:linux-386) printf '%s\n' '305582ceb358b474be16d8e9af48b4da25a0445d07e553df1e2c7c7d2760188b' ;;
+        1.134.0:linux-ppc64le) printf '%s\n' '36ef6e0e3cba18d033355db717e0e7580df47eb7af465ab4961be55029b94387' ;;
+        1.134.0:linux-s390x) printf '%s\n' 'e2c04962719b17e8bcb75e6b36c9d80496c09c3d1a0a6b552910d2b6a0bfc0f7' ;;
         *) return 1 ;;
     esac
 }
@@ -184,7 +184,7 @@ if [ "${VERSION}" = "latest" ]; then
     echo "Looking up the latest glab release..."
     if ! VERSION="$(resolve_latest_version "gitlab-org/cli")"; then
         echo "Could not determine the latest glab version." >&2
-        echo "Set the 'version' option to a specific release (for example \"1.131.0\") to skip the lookup." >&2
+        echo "Set the 'version' option to a specific release (for example \"1.134.0\") to skip the lookup." >&2
         exit 1
     fi
 fi

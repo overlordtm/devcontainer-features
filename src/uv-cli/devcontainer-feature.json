@@ -1,6 +1,6 @@
 {
     "id": "uv-cli",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "name": "uv CLI (uv)",
     "description": "Installs the uv Python package and project manager CLI (uv and uvx) from official GitHub releases.",
     "documentationURL": "https://github.com/overlordtm/devcontainer-features/tree/main/src/uv-cli",
@@ -16,10 +16,10 @@
         "version": {
             "type": "string",
             "proposals": [
-                "0.13.9",
+                "0.13.10",
                 "latest"
             ],
-            "default": "0.13.9",
+            "default": "0.13.10",
             "description": "Version of uv to install."
         },
         "hash": {

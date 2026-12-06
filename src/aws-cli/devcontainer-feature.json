@@ -1,6 +1,6 @@
 {
     "id": "aws-cli",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "name": "AWS CLI (aws)",
     "description": "Installs the AWS CLI v2 (aws) from official AWS release bundles.",
     "documentationURL": "https://github.com/overlordtm/devcontainer-features/tree/main/src/aws-cli",
@@ -15,10 +15,10 @@
         "version": {
             "type": "string",
             "proposals": [
-                "2.42.0",
+                "2.43.0",
                 "latest"
             ],
-            "default": "2.42.0",
+            "default": "2.43.0",
             "description": "Version of the AWS CLI v2 to install."
         },
         "hash": {

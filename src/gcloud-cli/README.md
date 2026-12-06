@@ -6,7 +6,7 @@ Installs the [Google Cloud CLI](https://cloud.google.com/sdk/docs) (`gcloud`, `g
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| `version` | string | `594.0.0` | Google Cloud CLI version to install, for example `594.0.0`. |
+| `version` | string | `594.0.1` | Google Cloud CLI version to install, for example `594.0.1`. |
 | `hash` | string | `auto` | SHA-256/SHA-512 checksum, `auto` to use the built-in checksum map, or `disabled` to skip verification. |
 
 ## Usage
@@ -15,7 +15,7 @@ Installs the [Google Cloud CLI](https://cloud.google.com/sdk/docs) (`gcloud`, `g
 {
     "features": {
         "ghcr.io/overlordtm/devcontainer-features/gcloud-cli:0": {
-            "version": "594.0.0"
+            "version": "594.0.1"
         }
     }
 }
@@ -29,7 +29,7 @@ Installs the [Google Cloud CLI](https://cloud.google.com/sdk/docs) (`gcloud`, `g
 - The Linux builds are linked against glibc, so musl-based distributions such as Alpine Linux are not supported.
 - The SDK directory is root-owned. Running `gcloud components install` as a non-root user requires write access to that directory, or install additional components at image build time.
 - The CLI stores its configuration and credentials in `~/.config/gcloud`; this Feature does not persist that directory.
-- `version` defaults to the pinned release `594.0.0` so builds are reproducible. Set `"version": "latest"` to install the current release at build time; that requires network access and a known checksum.
+- `version` defaults to the pinned release `594.0.1` so builds are reproducible. Set `"version": "latest"` to install the current release at build time; that requires network access and a known checksum.
 
 ## Checksum verification
 
@@ -39,7 +39,7 @@ Downloads are checked against the built-in SHA-256 map for known versions. If `l
 {
     "features": {
         "ghcr.io/overlordtm/devcontainer-features/gcloud-cli:0": {
-            "version": "594.0.0",
+            "version": "594.0.1",
             "hash": "<sha256-or-sha512-digest>"
         }
     }

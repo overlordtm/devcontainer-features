@@ -3,7 +3,7 @@
         "image": "debian:trixie",
         "features": {
             "opentofu-cli": {
-                "version": "1.13.9",
+                "version": "1.13.11",
                 "hash": "disabled"
             }
         }

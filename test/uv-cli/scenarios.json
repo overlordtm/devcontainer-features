@@ -3,7 +3,7 @@
         "image": "debian:trixie",
         "features": {
             "uv-cli": {
-                "version": "0.13.9",
+                "version": "0.13.10",
                 "hash": "disabled"
             }
         }

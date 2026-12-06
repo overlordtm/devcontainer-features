@@ -1,6 +1,6 @@
 {
     "id": "gcloud-cli",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "name": "Google Cloud CLI (gcloud)",
     "description": "Installs the Google Cloud CLI (gcloud, gsutil, and bq) from official Google Cloud SDK releases.",
     "documentationURL": "https://github.com/overlordtm/devcontainer-features/tree/main/src/gcloud-cli",
@@ -16,10 +16,10 @@
         "version": {
             "type": "string",
             "proposals": [
-                "594.0.0",
+                "594.0.1",
                 "latest"
             ],
-            "default": "594.0.0",
+            "default": "594.0.1",
             "description": "Version of the Google Cloud CLI to install."
         },
         "hash": {

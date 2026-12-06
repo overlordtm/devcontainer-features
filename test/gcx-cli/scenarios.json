@@ -3,7 +3,7 @@
         "image": "debian:trixie",
         "features": {
             "gcx-cli": {
-                "version": "1.8.0",
+                "version": "1.9.1",
                 "hash": "disabled"
             }
         }
@@ -12,7 +12,7 @@
         "image": "debian:trixie",
         "features": {
             "gcx-cli": {
-                "version": "1.8.0",
+                "version": "1.9.1",
                 "hash": "disabled",
                 "keychain": true,
                 "telemetry": true

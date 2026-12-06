@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${VERSION:-1.8.0}"
+VERSION="${VERSION:-1.9.1}"
 HASH_INPUT="${HASH:-auto}"
 KEYCHAIN="${KEYCHAIN:-false}"
 TELEMETRY="${TELEMETRY:-false}"
@@ -15,8 +15,8 @@ fi
 # and <platform> matches the platform identifier used in the download URL.
 lookup_checksum() {
     case "$1:$2" in
-        1.8.0:linux-amd64) printf '%s\n' '85e21eeecae4ed2f21a40934bb127f0ec3bc2461f024404a709bf6e448b0e975' ;;
-        1.8.0:linux-arm64) printf '%s\n' '78d4d03a3b2fea6cfde5aceae0d464b5ac7cc3a2b59269437120e0708b56f438' ;;
+        1.9.1:linux-amd64) printf '%s\n' 'c40c250d10df7e7955dc276d1c47f329560a68c3774aa8e2fb4ed10308b57651' ;;
+        1.9.1:linux-arm64) printf '%s\n' 'e5e1e096e863adcbede30cea1b3fff1da170a7bb81d5b4f67a66a7bd452b8f7e' ;;
         *) return 1 ;;
     esac
 }
@@ -185,7 +185,7 @@ if [ "${VERSION}" = "latest" ]; then
     if ! VERSION="$(resolve_latest_version "grafana/gcx")"; then
         echo "Could not determine the latest gcx version." >&2
         echo "GitHub may be rate limiting this build (HTTP 403) or unreachable." >&2
-        echo "Set the 'version' option to a specific release (for example \"1.8.0\") to skip the lookup." >&2
+        echo "Set the 'version' option to a specific release (for example \"1.9.1\") to skip the lookup." >&2
         exit 1
     fi
 fi

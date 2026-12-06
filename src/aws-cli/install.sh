@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${VERSION:-2.42.0}"
+VERSION="${VERSION:-2.43.0}"
 HASH_INPUT="${HASH:-auto}"
 
 if [ "$(id -u)" -ne 0 ]; then
@@ -13,8 +13,8 @@ fi
 # and <platform> matches the platform identifier used in the download URL.
 lookup_checksum() {
     case "$1:$2" in
-        2.42.0:linux-x86_64) printf '%s\n' 'aadc6bdaf7ec3af4660f0699daa23986434dd615c7fa9149ec7de237a37e8572' ;;
-        2.42.0:linux-aarch64) printf '%s\n' 'ec914b286c4cad7e6e7d81b5b4190ef435482a7cccc5013747b1285a993f3c37' ;;
+        2.43.0:linux-x86_64) printf '%s\n' '91b692b02a6af590e5690a969703f5eac42cacd68b982b939570b9d91841247b' ;;
+        2.43.0:linux-aarch64) printf '%s\n' 'a1528f2305d1e5ba35705f3d20759a249ffdf1fdff5054cd636f28fab439d465' ;;
         *) return 1 ;;
     esac
 }
@@ -164,7 +164,7 @@ if [ "${VERSION}" = "latest" ]; then
     echo "Looking up the latest AWS CLI release..."
     if ! VERSION="$(resolve_latest_version)"; then
         echo "Could not determine the latest AWS CLI version." >&2
-        echo "Set the 'version' option to a specific release (for example \"2.42.0\") to skip the lookup." >&2
+        echo "Set the 'version' option to a specific release (for example \"2.43.0\") to skip the lookup." >&2
         exit 1
     fi
 fi

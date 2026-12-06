@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${VERSION:-2.105.0}"
+VERSION="${VERSION:-2.106.0}"
 HASH_INPUT="${HASH:-auto}"
 
 if [ "$(id -u)" -ne 0 ]; then
@@ -13,10 +13,10 @@ fi
 # and <platform> matches the platform identifier used in the download URL.
 lookup_checksum() {
     case "$1:$2" in
-        2.105.0:linux-amd64) printf '%s\n' '79e7ab5db738c48777b696e374f8b428f0647debfb424f44d2f426370407fe2f' ;;
-        2.105.0:linux-arm64) printf '%s\n' 'b1278c75107423d818f1937fd92cafc9e5e9b606631568f68d7fb816f5885a02' ;;
-        2.105.0:linux-armv6) printf '%s\n' '245d24e084724ff2cce4fb914d632dd4d0976a4161de18e61ea619360209a3c5' ;;
-        2.105.0:linux-386) printf '%s\n' 'fd3b7a5fd9404bd4560f476018ca87bc080980774115fdf2792ffc09a67fb445' ;;
+        2.106.0:linux-amd64) printf '%s\n' 'a476449fa9625413c54a3734eded62e9e480e49f421ff08e7f3b3879c059a033' ;;
+        2.106.0:linux-arm64) printf '%s\n' '5e8a0c51e1a8345f36bd0b8bb88604b6a5388df16f3ab3e3b9b6d794fa223a67' ;;
+        2.106.0:linux-armv6) printf '%s\n' '038c91b479a053aaaf2bc5c258779930dba0aa23aec8636a4a2308c424514bcf' ;;
+        2.106.0:linux-386) printf '%s\n' '4718e9ae716570d5fb75abedeef08eab4c0afb2eaff72396acae82dd79f245e8' ;;
         *) return 1 ;;
     esac
 }
@@ -184,7 +184,7 @@ if [ "${VERSION}" = "latest" ]; then
     echo "Looking up the latest gh release..."
     if ! VERSION="$(resolve_latest_version "cli/cli")"; then
         echo "Could not determine the latest gh version." >&2
-        echo "Set the 'version' option to a specific release (for example \"2.105.0\") to skip the lookup." >&2
+        echo "Set the 'version' option to a specific release (for example \"2.106.0\") to skip the lookup." >&2
         exit 1
     fi
 fi

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${VERSION:-1.13.9}"
+VERSION="${VERSION:-1.13.11}"
 HASH_INPUT="${HASH:-auto}"
 
 if [ "$(id -u)" -ne 0 ]; then
@@ -13,10 +13,10 @@ fi
 # and <platform> matches the platform identifier used in the download URL.
 lookup_checksum() {
     case "$1:$2" in
-        1.13.9:linux-amd64) printf '%s\n' 'b34b327cc1ef07178207b6f2cd1f5276537d3e5b7be316500f6dac50d4c0a857' ;;
-        1.13.9:linux-arm64) printf '%s\n' '5dc196dde75b667e4806d358310ec96742774cd0993c54c1237efee5644b69b8' ;;
-        1.13.9:linux-arm) printf '%s\n' '95fffc917a2e608c5f6e9c359d8840be490c2e26de866dc1c4407418e29a6e9a' ;;
-        1.13.9:linux-386) printf '%s\n' 'd8e01fbcfce88dd51c2a3895b41a41ebd06a37ca8f48c9495f303d7de75df467' ;;
+        1.13.11:linux-amd64) printf '%s\n' 'a1a6709a90d0e83a8ad8108df9a1aeec7e9d33127670e5a4ccbe244125a79e44' ;;
+        1.13.11:linux-arm64) printf '%s\n' 'f161e2190a1b1c743748bc73acb2a0d9f139e01334d10fbf5213ced0cf7484aa' ;;
+        1.13.11:linux-arm) printf '%s\n' 'fe78c3862be6262522cdf5a71d90f0ca8faac76856a37649695eafece3f3789d' ;;
+        1.13.11:linux-386) printf '%s\n' '6f7888610a8b1a2eb1357f45ede62918260b6857394640fbdf4d673f88956f8f' ;;
         *) return 1 ;;
     esac
 }
@@ -184,7 +184,7 @@ if [ "${VERSION}" = "latest" ]; then
     echo "Looking up the latest OpenTofu release..."
     if ! VERSION="$(resolve_latest_version "opentofu/opentofu")"; then
         echo "Could not determine the latest OpenTofu version." >&2
-        echo "Set the 'version' option to a specific release (for example \"1.13.9\") to skip the lookup." >&2
+        echo "Set the 'version' option to a specific release (for example \"1.13.11\") to skip the lookup." >&2
         exit 1
     fi
 fi

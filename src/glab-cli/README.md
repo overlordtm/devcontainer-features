@@ -6,7 +6,7 @@ Installs the official [GitLab CLI](https://gitlab.com/gitlab-org/cli) from GitLa
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| `version` | string | `1.131.0` | `glab` version to install, for example `1.131.0`. |
+| `version` | string | `1.134.0` | `glab` version to install, for example `1.134.0`. |
 | `hash` | string | `auto` | SHA-256/SHA-512 checksum, `auto` to use the built-in checksum map, or `disabled` to skip verification. |
 
 ## Usage
@@ -15,7 +15,7 @@ Installs the official [GitLab CLI](https://gitlab.com/gitlab-org/cli) from GitLa
 {
     "features": {
         "ghcr.io/overlordtm/devcontainer-features/glab-cli:0": {
-            "version": "1.131.0"
+            "version": "1.134.0"
         }
     }
 }
@@ -25,7 +25,7 @@ Installs the official [GitLab CLI](https://gitlab.com/gitlab-org/cli) from GitLa
 
 - Supports `linux/amd64`, `linux/arm64`, `linux/armv6`, `linux/386`, `linux/ppc64le`, and `linux/s390x`.
 - `glab` stores its configuration in `~/.config/glab-cli`; this Feature does not persist that directory. Pair it with [`glab-cli-persistence`](../glab-cli-persistence) to keep authentication, aliases, and managed binaries across container rebuilds.
-- `version` defaults to the pinned release `1.131.0` so builds are reproducible. Set `"version": "latest"` to resolve the newest release at build time; that requires network access and a known checksum.
+- `version` defaults to the pinned release `1.134.0` so builds are reproducible. Set `"version": "latest"` to resolve the newest release at build time; that requires network access and a known checksum.
 
 ## Checksum verification
 
@@ -35,7 +35,7 @@ Downloads are checked against the built-in SHA-256 map for known versions. If `l
 {
     "features": {
         "ghcr.io/overlordtm/devcontainer-features/glab-cli:0": {
-            "version": "1.131.0",
+            "version": "1.134.0",
             "hash": "<sha256-or-sha512-digest>"
         }
     }

@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-VERSION="${VERSION:-2.3.2}"
+VERSION="${VERSION:-2.4.3}"
 HASH_INPUT="${HASH:-auto}"
 
 if [ "$(id -u)" -ne 0 ]; then
@@ -13,12 +13,12 @@ fi
 # and <target> matches the npm platform package name suffix.
 lookup_checksum() {
     case "$1:$2" in
-        2.3.2:linux-x64) printf '%s\n' '845468e35aa5a2b574945a0b96675e64c604f5279ced9aa7245068d8c0b6f6bb' ;;
-        2.3.2:linux-arm64) printf '%s\n' '91a937129efdae8eb8c0c5018ae533f9f35117f26ffd9a4d1f7a5f9da1e69306' ;;
-        2.3.2:linux-x64-baseline) printf '%s\n' 'e567dcdb1310dcae4e442077e0d508e10a80c1b996131a04dc9b978cdd26e5cd' ;;
-        2.3.2:linux-x64-musl) printf '%s\n' 'b6a1d2a6271f0d2703d60e6345113cb04d216a0a7c09756ac63f3ad038ea1117' ;;
-        2.3.2:linux-arm64-musl) printf '%s\n' 'a22614aea091eb25484df9169bfa7335bd6b0351bdd47503d8e26dc8441256ee' ;;
-        2.3.2:linux-x64-baseline-musl) printf '%s\n' '6b6e9f6bf26cb93f68eece94dcf80b5e2fa40ab3f17a6bb0a57c749a8a31dd0c' ;;
+        2.4.3:linux-x64) printf '%s\n' 'e1fbde9c041bab547842149d09273f387aa4062fda51f9c16af7dc339abb01be' ;;
+        2.4.3:linux-arm64) printf '%s\n' 'b6310e052c3403902f637f4a56890afe4e7d570fe131f153b198006d711741a3' ;;
+        2.4.3:linux-x64-baseline) printf '%s\n' '802cd5f4e1a974380b3cb2fa6c2f087374fd1f0ec971891ab694d45389ba7ae0' ;;
+        2.4.3:linux-x64-musl) printf '%s\n' 'cb80a6706b5c559e13c4970b732f12adf78c1fdb041da00d53e25eb63a250cbc' ;;
+        2.4.3:linux-arm64-musl) printf '%s\n' '351d763a3fffbc65baba153c2c61d59892609a8469eb671fbe079b38d04d1e57' ;;
+        2.4.3:linux-x64-baseline-musl) printf '%s\n' 'e57e7cb46f7fa88da55da1ed2d8f8009ea63dba7cd43e702e14b0bc3b46bdbc2' ;;
         *) return 1 ;;
     esac
 }
@@ -203,7 +203,7 @@ if [ "${VERSION}" = "latest" ]; then
 
     if [ -z "${VERSION}" ]; then
         echo "Could not determine the latest OpenCode version." >&2
-        echo "Set the 'version' option to a specific release (for example \"2.3.2\") to skip the lookup." >&2
+        echo "Set the 'version' option to a specific release (for example \"2.4.3\") to skip the lookup." >&2
         exit 1
     fi
 fi

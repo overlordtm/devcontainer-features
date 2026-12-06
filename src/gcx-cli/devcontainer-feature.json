@@ -1,6 +1,6 @@
 {
     "id": "gcx-cli",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "name": "Grafana CLI (gcx)",
     "description": "Installs the Grafana CLI (gcx) from official GitHub releases.",
     "documentationURL": "https://github.com/overlordtm/devcontainer-features/tree/main/src/gcx-cli",
@@ -14,10 +14,10 @@
         "version": {
             "type": "string",
             "proposals": [
-                "1.8.0",
+                "1.9.1",
                 "latest"
             ],
-            "default": "1.8.0",
+            "default": "1.9.1",
             "description": "Version of gcx to install."
         },
         "hash": {

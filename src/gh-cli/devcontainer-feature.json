@@ -1,6 +1,6 @@
 {
     "id": "gh-cli",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "name": "GitHub CLI (gh)",
     "description": "Installs the GitHub CLI (gh) from official GitHub releases.",
     "documentationURL": "https://github.com/overlordtm/devcontainer-features/tree/main/src/gh-cli",
@@ -13,10 +13,10 @@
         "version": {
             "type": "string",
             "proposals": [
-                "2.105.0",
+                "2.106.0",
                 "latest"
             ],
-            "default": "2.105.0",
+            "default": "2.106.0",
             "description": "Version of gh to install."
         },
         "hash": {

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${VERSION:-1.3.2}"
+VERSION="${VERSION:-1.4.0}"
 HASH_INPUT="${HASH:-auto}"
 
 if [ "$(id -u)" -ne 0 ]; then
@@ -13,9 +13,9 @@ fi
 # and <platform> matches the platform identifier used in the download URL.
 lookup_checksum() {
     case "$1:$2" in
-        1.3.2:linux-amd64) printf '%s\n' 'cbe24006683f8eb669266162894b9a522a1af52f2665fbc63a4bb032ed26ac10' ;;
-        1.3.2:linux-arm64) printf '%s\n' '6b8dc4333c53a5a57c9e5834e3a48f92605d7154014cd07269ff3327db5d37f4' ;;
-        1.3.2:linux-arm) printf '%s\n' '0ceba62c92701b30b3336abf064714c1a6ea5fa0c75ee367ce36d4f9c0f8e6ce' ;;
+        1.4.0:linux-amd64) printf '%s\n' '63d2f666efd5456eff86c956449ecb322f2b6eb6c5a5af4714ebb318650867cd' ;;
+        1.4.0:linux-arm64) printf '%s\n' '2d6f8a8c3eb30f365103993601a71fce71e57eeccf6a4c43c42192f899eab436' ;;
+        1.4.0:linux-arm) printf '%s\n' '691d0d9800eaea8842a3e532c1d35e1cebe1f63c604255887dc8d54c06dafbd5' ;;
         *) return 1 ;;
     esac
 }
@@ -183,7 +183,7 @@ if [ "${VERSION}" = "latest" ]; then
     echo "Looking up the latest age release..."
     if ! VERSION="$(resolve_latest_version "FiloSottile/age")"; then
         echo "Could not determine the latest age version." >&2
-        echo "Set the 'version' option to a specific release (for example \"1.3.2\") to skip the lookup." >&2
+        echo "Set the 'version' option to a specific release (for example \"1.4.0\") to skip the lookup." >&2
         exit 1
     fi
 fi
